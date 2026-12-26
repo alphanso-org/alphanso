@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-12-25
+
 ### Added
 
 - `results.yaml` files now begin with a comment block listing the units of every result for the calculation type. YAML loaders ignore the comments, so the data reads back unchanged.
